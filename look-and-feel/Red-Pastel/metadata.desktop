@@ -1,0 +1,13 @@
+[Desktop Entry]
+Name=Red-Pastel
+X-KDE-PluginInfo-Author=DharamDhurandhar
+X-KDE-PluginInfo-Category=Plasma Look And Feel
+X-KDE-PluginInfo-Email=rkstrdee@gmail.com
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-PluginInfo-License=GPL 3+
+X-KDE-PluginInfo-Name=Red-pastel
+X-KDE-PluginInfo-Version=0.1
+X-KDE-PluginInfo-Website=https://github.com/rkstrdee/pastel
+X-KDE-ServiceTypes=Plasma/LookAndFeel
+
+X-KPackage-Dependencies=kns://colorschemes.knsrc/api.kde-look.org/1691111,kns://colorschemes.knsrc/api.kde-look.org/1691102,kns://plasma-themes.knsrc/api.kde-look.org/1691207,kns://wallpaper.knsrc/api.kde-look.org/1690584,kns://wallpaper.knsrc/api.kde-look.org/1541309,kns://wallpaper.knsrc/api.kde-look.org/1541305,kns://wallpaper.knsrc/api.kde-look.org/1562665,kns://wallpaper.knsrc/api.kde-look.org/1541302,kns://wallpaper.knsrc/api.kde-look.org/1541308

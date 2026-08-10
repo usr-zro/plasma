@@ -1,0 +1,34 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "rkstrdee@gmail.com",
+                "Name": "Dharam Dhurandhar"
+            }
+        ],
+        "Category": "Global Themes (Plasma 6)",
+        "ServiceTypes": [
+            "Plasma/LookAndFeel"
+        ],
+        "EnabledByDefault": true,
+        "Name": "Red Pastel",
+        "Description": "Immerse yourself in a stark red, anime-inspired KDE theme, offering a dramatic late-night ambiance and sleek design, perfect for a bold and sophisticated desktop experience.",
+        "Id": "Red-Pastel",
+        "Version": "3.0",
+        "License": "GPL-2.0+",
+        "Website": "https://github.com/rkstrdee/Stone"
+    },
+    "X-KPackage-Dependencies": [
+        "kns://colorschemes.knsrc/api.kde-look.org/1691111",
+        "kns://colorschemes.knsrc/api.kde-look.org/1691102",
+        "kns://plasma-themes.knsrc/api.kde-look.org/1691207",
+        "kns://wallpaper.knsrc/api.kde-look.org/1690584",
+        "kns://wallpaper.knsrc/api.kde-look.org/1541309",
+        "kns://wallpaper.knsrc/api.kde-look.org/1541305",
+        "kns://wallpaper.knsrc/api.kde-look.org/1562665",
+        "kns://wallpaper.knsrc/api.kde-look.org/1541302",
+        "kns://wallpaper.knsrc/api.kde-look.org/1541308"
+
+    ]
+}

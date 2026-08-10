@@ -1,0 +1,35 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "die4ever2005@gmail.com",
+                "Name": "Die4Ever"
+            }
+        ],
+        "Description": "A fork of Reactionary Plus to try to make it more Windows ME style, but dark. Use with SE98 WM Theme for the GTK theme. Also check out the included dark color theme.",
+        "Id": "WinMEDark",
+        "Name": "WinME Dark",
+        "Category": "Global Themes (Plasma 6)",
+        "License": "GPL 3+",
+        "ServiceTypes": [
+            "Plasma/LookAndFeel"
+        ],
+        "Version": "0.9",
+        "EnabledByDefault": true,
+        "Website": "https://github.com/Die4Ever/KDE-Windows-98-Theme"
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;Retro;Windows;WinME;ME;Dark;Reactionary",
+    "X-Plasma-APIVersion": "2",
+    "X-Plasma-MainScript": "defaults",
+    "X-KPackage-Dependencies": [
+        "kns://aurorae.knsrc/api.kde-look.org/2331475",
+        "kns://aurorae.knsrc/api.kde-look.org/2331468",
+        "kns://icons.knsrc/api.kde-look.org/2330873",
+        "kns://xcursor.knsrc/api.kde-look.org/2330874",
+        "kns://colorschemes.knsrc/api.kde-look.org/2331038",
+        "kns://colorschemes.knsrc/api.kde-look.org/2331483",
+        "kns://colorschemes.knsrc/api.kde-look.org/2331484",
+        "kns://plasma-themes.knsrc/api.kde-look.org/1252412"
+    ]
+}
